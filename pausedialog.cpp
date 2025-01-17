@@ -11,7 +11,7 @@ PauseDialog::PauseDialog(QWidget *parent) : QDialog(parent) {
     saveButton = new QPushButton("存档", this);
     saveButton->setFixedSize(200, 50);
     saveButton->move(50, 90);
-
+    
     connect(resumeButton, &QPushButton::clicked, this, &PauseDialog::on_resumeButton_clicked);
     connect(saveButton, &QPushButton::clicked, this, &PauseDialog::on_saveButton_clicked);
 }
