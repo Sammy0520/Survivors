@@ -20,19 +20,7 @@ SelectCharacterWindow::SelectCharacterWindow(QWidget *parent) :QWidget(parent) {
 
     this->setFixedSize(814, 608);
     this->setWindowTitle("角色选择");
-    // QMediaPlayer* music = new QMediaPlayer(this);  // 定义全局变量
-    // QAudioOutput* audioOutput = new QAudioOutput(this);
-    // music->setSource(QUrl("qrc:/res/music.wav"));
-    // //music->play();
 
-    // if (music->isAvailable()) {
-    //     //music->setVolume(50);  // 设置音量，范围 0-100
-    //     music->setAudioOutput(audioOutput);  // 将 QMediaPlayer 与 QAudioOutput 关联
-    //     audioOutput->setVolume(0.5);
-    //     music->play();  // 开始播放音乐
-    // } else {
-    //     qDebug() << "QMediaPlayer is not available";
-    // }
 
     QGraphicsScene* scene = new QGraphicsScene(this);
 
@@ -148,10 +136,7 @@ SelectCharacterWindow::SelectCharacterWindow(QWidget *parent) :QWidget(parent) {
         mainWindow->show();
         //emit characterSelected(3);
     });
-    // connect(shopButton, &QPushButton::clicked, this, [](){
-    //     ShopWindow *shopWindow = new ShopWindow();
-    //     shopWindow->show();
-    // });
+
     connect(shopButton, &QPushButton::clicked, this, [this, scene, text1, text2, text3, text4, text5, text6, text7](){
         ShopWindow *shopWindow = new ShopWindow();
         connect(shopWindow, &ShopWindow::updateGlobalInfo, this, [this, scene, text1, text2, text3, text4, text5, text6, text7](){
