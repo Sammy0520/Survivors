@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/map1.jpg</file>
+        <file>res/map2.jpg</file>
+        <file>res/map3.jpg</file>
+        <file>res/role1_1.png</file>
+        <file>res/role1_2.png</file>
+        <file>res/role2_1.png</file>
+        <file>res/role2_2.png</file>
+        <file>res/start.jpg</file>
+        <file>res/role3_1.png</file>
+        <file>res/role3_2.png</file>
+        <file>res/role1.png</file>
+        <file>res/select.jpg</file>
+        <file>res/enemy_1.png</file>
+        <file>res/enemy_2.png</file>
+        <file>res/background.png</file>
+        <file>res/1.png</file>
+        <file>res/2.png</file>
+        <file>res/3.png</file>
+        <file>res/Coin.png</file>
+        <file>res/Star.png</file>
+        <file>res/Heart.png</file>
+        <file>res/role2.png</file>
+        <file>res/Start.png</file>
+        <file>res/shop.png</file>
+        <file>res/shop_hover.png</file>
+        <file>res/read.png</file>
+        <file>res/read_hover.png</file>
+        <file>res/button.png</file>
+        <file>res/button_hover.png</file>
+        <file>res/pause.png</file>
+        <file>res/pause_hover.png</file>
+        <file>res/-1.png</file>
+        <file>res/music.mp3</file>
+        <file>res/music.wav</file>
+    </qresource>
+</RCC>
