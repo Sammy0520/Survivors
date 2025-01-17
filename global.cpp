@@ -1,10 +1,8 @@
 #include "global.h"  // 包含 global.h
 #include <fstream>
 #include <iostream>
-#include <QMediaPlayer>
 #include <QUrl>
 #include <QDebug>
-#include <QAudioOutput>
 
 int globalCoins = 0;  //
 int extra_lives = 0;
@@ -13,8 +11,6 @@ int extra_attack = 0;
 int revive_counts = 0;
 int weaponRange = 0;
 int global_lastTime = 0;
-// QMediaPlayer* music = new QMediaPlayer(this);  // 定义全局变量
-// QAudioOutput* audioOutput = new QAudioOutput(this);
 
 // 定义存档文件路径
 const std::string SAVE_FILE_PATH = "global_values.txt";
@@ -112,17 +108,3 @@ void loadGlobalValues() {
     }
 }
 
-void play(){
-    // music->setSource(QUrl(":/res/music.wav"));
-    // //music->play();
-
-    // if (music->isAvailable()) {
-    //     //music->setVolume(50);  // 设置音量，范围 0-100
-    //     music->setAudioOutput(audioOutput);  // 将 QMediaPlayer 与 QAudioOutput 关联
-    //     audioOutput->setVolume(1);
-    //     qDebug() << "ok";
-    //     music->play();  // 开始播放音乐
-    // } else {
-    //     qDebug() << "QMediaPlayer is not available";
-    // }
-}
