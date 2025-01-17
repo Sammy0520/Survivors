@@ -19,8 +19,8 @@ private slots:
     void on_saveButton_clicked();
 
 private:
-    QPushButton *resumeButton;
-    QPushButton *saveButton;
+    QPushButton *resumeButton; //返回游戏
+    QPushButton *saveButton; //存档退出
 };
 
 #endif // PAUSEDIALOG_H
