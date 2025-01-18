@@ -23,13 +23,18 @@ void Map::generateObstacles(int n) {
 }
 
 bool Map::isObstacle(float x, float y) const {
+    int ix = static_cast<int>(floor(x));
+    int iy = static_cast<int>(floor(y));
+    int cx = static_cast<int>(ceil(x));
+    int cy = static_cast<int>(ceil(y));
+
     if (floor(x) == x && floor(y) == y) {
-        return obstacles.contains(qMakePair(floor(x), floor(y)));
+        return obstacles.contains(qMakePair(ix, iy));
     } else if (floor(x) == x) {
-        return obstacles.contains(qMakePair(floor(x), floor(y))) || obstacles.contains(qMakePair(floor(x), floor(y) + 1));
+        return obstacles.contains(qMakePair(ix, iy)) || obstacles.contains(qMakePair(ix, cy));
     } else if (floor(y) == y) {
-        return obstacles.contains(qMakePair(floor(x), floor(y))) || obstacles.contains(qMakePair(floor(x) + 1, floor(y)));
+        return obstacles.contains(qMakePair(ix, iy)) || obstacles.contains(qMakePair(cx, iy));
     }
-    return obstacles.contains(qMakePair(floor(x), floor(y))) || obstacles.contains(qMakePair(ceil(x), floor(y))) ||
-           obstacles.contains(qMakePair(floor(x), ceil(y))) || obstacles.contains(qMakePair(ceil(x), ceil(y)));
+    return obstacles.contains(qMakePair(ix, iy)) || obstacles.contains(qMakePair(cx, iy)) ||
+           obstacles.contains(qMakePair(ix, cy)) || obstacles.contains(qMakePair(cx, cy));
 }
