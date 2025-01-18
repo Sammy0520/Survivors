@@ -14,7 +14,6 @@ int main(int argc, char *argv[]){
     QMediaPlayer* music = new QMediaPlayer();  // 定义全局变量
     QAudioOutput* audioOutput = new QAudioOutput();
     music->setSource(QUrl("qrc:/res/music.wav"));
-    //music->play();
 
     if (music->isAvailable()) {
         //music->setVolume(50);  // 设置音量，范围 0-100
